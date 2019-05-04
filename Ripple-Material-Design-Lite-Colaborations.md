@@ -1,14 +1,14 @@
-Material Design Lite lets you add a Material Design look and feel to your websites. You can integrate `NgRippleModule` with `@angular-mdl/core`.<br>
+Material Design Lite lets you add a Material Design look and feel to your websites. You can integrate `NgRippleModule` with `material-design-lite`.<br>
 
 ### How to integrate:
    1. Install angular material design lite.
    ```ts
-      npm install @angular-mdl/core --save
+      npm install material-design-lite --save
    ```
    2. Import the styling `your_project_root/src/style.scss`
    ```ts
       ...
-      @import '~@angular-mdl/core/scss/material-design-lite';
+      @import "node_modules/material-design-lite/src/material-design-lite.scss";
       ...
    ```
    3. Get desired styling classes at `https://getmdl.io/components/index.html` exclude `mdl-js-ripple-effect`.
