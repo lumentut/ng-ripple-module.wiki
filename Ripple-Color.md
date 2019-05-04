@@ -55,5 +55,5 @@ const myCustomColor: RippleConfigs = {
 })
 export class MyModule { ... }
 ```
-The `rippleDefaultBgColor` and `activeDefaultBgColor` is used for setting default background color of `ripple-core` and `ripple-bg` in entire of you app. The light color of `light` attribute is determined by 
+The `rippleDefaultBgColor` and `activeDefaultBgColor` is used for setting default background color of all `ripple-core` and `ripple-bg` element in your app. The light color of `light` attribute is determined by 
   `rippleLightBgColor` and `activeLightBgColor`.
