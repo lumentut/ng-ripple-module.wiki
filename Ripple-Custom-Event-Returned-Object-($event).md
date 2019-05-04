@@ -1,4 +1,4 @@
-Every [events](https://github.com/yohaneslumentut/ng-ripple-module/wiki/5.Ripple-Events) provides by this module  will return a custom event object. The returned value is an `RippleEvent` object as shown below:
+Every [events](https://github.com/yohaneslumentut/ng-ripple-module/wiki/Ripple-Events) provides by this module  will return a custom event object. The returned value is an `RippleEvent` object as shown below:
 ```ts
 target: HTMLElement;      // your host element
 type: string;             // rtap | rpress | rpressup | rclick
