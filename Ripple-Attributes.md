@@ -2,7 +2,7 @@ Attributes: `light`, `centered-ripple`, `fixed-ripple`, `immediate-event`<br><br
 ### `light`
 By default, the module is shipped out with `dark` ripple effect. If you need a light/white ripple effect, just use `light` attribute.<br>
 <br>
-**Note:** You can change the default ripple & background color with [Custom Configs](https://github.com/yohaneslumentut/ng-ripple-module/wiki/8.Custom-Configuration) whether at your `@NgModule` or `@Component`.
+**Note:** You can change the default ripple & background color with [Custom Configs](https://github.com/yohaneslumentut/ng-ripple-module/wiki/Ripple-Custom-Configuration) whether at your `@NgModule` or `@Component`.
 ```html
   <button ripple light ...>...</button>
 ```
