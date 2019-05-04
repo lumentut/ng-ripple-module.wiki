@@ -1,5 +1,5 @@
 ## Custom Component
-As the other developer who don't like to write repetitive code, we can utilize the `ripple` directive at a custom component.
+We, developer, don't like to write repetitive code, so we can utilize the `ripple` directive at a custom component.
 
 ```ts
 ...
