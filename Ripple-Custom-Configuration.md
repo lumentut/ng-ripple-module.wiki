@@ -25,11 +25,11 @@ const configs: RippleConfigs = {
   splashOpacity:  ...             // number;
   tapLimit:  ...                  // number;
   activeClass:  ...               // string;
-  eventIncluded:  ...             // boolean;
+  eventIncluded:  ...             // boolean; (silent ripple)
   delayEvent:  ...                // boolean;
   delayValue:  ...                // number;
-  backgroundIncluded:  ...        // boolean;
-  dismountingTimeout:  ...        // number;
+  backgroundIncluded:  ...        // boolean; (no background option)
+  dismountingTimeout:  ...        // number; 
 };
 
 ...
