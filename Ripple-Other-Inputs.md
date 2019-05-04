@@ -1,7 +1,7 @@
 Inputs: `tapLimit`, `splashOpacity`, `activeClass`
 <br><br>
 ### `tapLimit`
-This input is used in determining limit of `rtap` event. Touchend that happened before `tapLimit` will be emitted as `rtap`. If device keep touched beyond `tapLimit` then `rpress` event will be emitted and followed by `rpressup` after touchend take place.<br>
+This input is used in determining limit of touch device `rtap` event. Touchend action that take place before `tapLimit` will be emitted as `rtap`. If contact between device and pointer still going on beyond `tapLimit` then `rpress` event will be emitted and followed by `rpressup` event after touchend take place.<br>
 ```html
   <button ripple tapLimit=700....></button>
 ```
