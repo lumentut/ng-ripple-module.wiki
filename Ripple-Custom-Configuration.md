@@ -11,19 +11,25 @@ import { NgRippleModule, RippleConfigs, GLOBAL_RIPPLE_CONFIGS } from 'ng-ripple-
 ...
 
 const configs: RippleConfigs = {
-  fixed: ...,                    // boolean
-  centered: ...,                 // boolean
-  light: ...,                    // boolean
-  rippleDefaultBgColor: ...,     // string
-  activeDefaultBgColor: ...,     // string
-  rippleLightBgColor: ...,       // string
-  activeLightBgColor: ...,       // string
-  fillTransition: ...,           // string
-  splashTransition: ...,         // string
-  fadeTransition: ...,           // string
-  bgFadeTransition: ...,         // string
-  splashOpacity: ...,            // integer
-  tapLimit: ...,                 // integer
+  fixed: ...                      // boolean;
+  centered:  ...                  // boolean;
+  light:  ...                     // boolean;
+  rippleDefaultBgColor:  ...      // string;
+  activeDefaultBgColor:  ...      // string;
+  rippleLightBgColor:  ...        // string;
+  activeLightBgColor:  ...        // string;
+  fillTransition:  ...            // string;
+  splashTransition:  ...          // string;
+  fadeTransition:  ...            // string;
+  bgFadeTransition:  ...          // string;
+  splashOpacity:  ...             // number;
+  tapLimit:  ...                  // number;
+  activeClass:  ...               // string;
+  eventIncluded:  ...             // boolean;
+  delayEvent:  ...                // boolean;
+  delayValue:  ...                // number;
+  backgroundIncluded:  ...        // boolean;
+  dismountingTimeout:  ...        // number;
 };
 
 ...
