@@ -15,4 +15,4 @@ Example: <br>
 ```
 <br>
 
-**Note:** To make the ripple directive works properly, you have to make sure the nest element [positioning & dimension](https://github.com/yohaneslumentut/ng-ripple-module/wiki/3.Positioning-&-Dimension)  
+**Note:** To make the ripple directive works properly, you have to make sure the nest element [positioning & dimension](https://github.com/yohaneslumentut/ng-ripple-module/wiki/Ripple-Positioning-&-Dimension)  
