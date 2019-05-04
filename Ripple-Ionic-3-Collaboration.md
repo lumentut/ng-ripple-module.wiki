@@ -1,5 +1,5 @@
-## Ionic 3 Colaboration
-Ionic lets web developers build, test, and deploy cross-platform hybrid mobile apps easier than ever. Below are examples of ripple directive in Ionic 3 application. Dont't forget to set the host element style position property into `relative`on your custom class. 
+## Ionic 3 Collaboration
+Ionic lets web developers build, test, and deploy cross-platform hybrid mobile apps easier than ever. Below are examples of ripple directive in Ionic 3 application. Don't forget to set the host element style position property into `relative` on your custom class.
 
 ```ts
 
@@ -306,3 +306,4 @@ Or you can create your own reusable directive to write the `md classes` into you
   </span><div class="button-effect"></div>
 </button>
 ```
+**Precautio**n: Ionic 3 have its own ripple effect. It is recommended not to use `ripple` directive together with its built in directive like `ion-btn`. Above `ion-btn` example only for example purposes. Please use its stylesheet class instead.
